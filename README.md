@@ -1,73 +1,70 @@
-# React + TypeScript + Vite
+# Investing Predictor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![Deploy static content to Pages](https://github.com/KasperKiviranta/Investing-Predictor/actions/workflows/deploy.yml/badge.svg)](https://github.com/KasperKiviranta/Investing-Predictor/actions/workflows/deploy.yml)
 
-Currently, two official plugins are available:
+A modern, interactive investment growth calculator built with React and TypeScript. This tool helps users visualize their financial future by predicting investment outcomes based on monthly contributions, interest rates, and compounding frequencies.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**[🚀 View Live Demo](https://KasperKiviranta.github.io/Investing-Predictor/)**
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Interactive Calculator:** Adjust monthly investments, interest rates, and duration to see real-time results.
+- **Visual Analytics:** Beautiful, interactive growth charts powered by Chart.js.
+- **Detailed Breakdown:** Comprehensive monthly table showing contributions, interest earned, and total balance.
+- **Multilingual Support:** Fully localized in English and Finnish (Suomi).
+- **Multiple Currencies:** Support for USD ($), EUR (€), and GBP (£).
+- **Dark/Light Mode:** Seamless theme switching with system preference detection.
+- **Persistent Settings:** Your preferences (theme, language, currency, inputs) are saved locally.
+- **Responsive Design:** Optimized for all devices using Bootstrap.
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- **Framework:** [React 19](https://react.dev/)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Bundler:** [Vite](https://vitejs.dev/)
+- **Styling:** [Bootstrap 5](https://getbootstrap.com/)
+- **Icons:** [Lucide React](https://lucide.dev/)
+- **Charts:** [Chart.js](https://www.chartjs.org/) & [react-chartjs-2](https://react-chartjs-2.js.org/)
+- **Internationalization:** [i18next](https://www.i18next.com/)
+- **Deployment:** [GitHub Actions](https://github.com/features/actions) & [GitHub Pages](https://pages.github.com/)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🚀 Getting Started
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Prerequisites
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- [Node.js](https://nodejs.org/) (v18 or higher recommended)
+- [npm](https://www.npmjs.com/)
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/KasperKiviranta/Investing-Predictor.git
+   cd Investing-Predictor
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+4. Open [http://localhost:5173](http://localhost:5173) in your browser.
+
+## 📦 Deployment
+
+The project is automatically deployed to GitHub Pages whenever changes are pushed to the `main` branch via GitHub Actions.
+
+To build the project manually:
+```bash
+npm run build
 ```
+The output will be in the `dist/` directory.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📄 License
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+This project is open-source and available under the MIT License.
